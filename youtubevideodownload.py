@@ -22,6 +22,9 @@ ydl_opts = {
     # Save file in selected path
     'outtmpl': os.path.join(DOWNLOAD_PATH, '%(title)s.%(ext)s'),
 
+    # Keep partial files so rerunning the URL resumes an interrupted download
+    'continuedl': True,
+
     'merge_output_format': 'mp4',
 }
 

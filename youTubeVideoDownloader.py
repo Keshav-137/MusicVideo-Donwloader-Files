@@ -38,6 +38,7 @@ ydl_opts = {
     # Retry settings (fix timeout crash)
     'retries': 10,
     'fragment_retries': 10,
+    'continuedl': True,
 
     # Timeout settings
     'socket_timeout': 30,
