@@ -7,7 +7,7 @@ import os
 SPOTIFY_URL = "https://open.spotify.com/playlist/0i2S0eEdftTrmLKueMWUKX?si=c3c77d534f694ba4"
 
 # 🔥 DEFINE BASE DOWNLOAD PATH
-BASE_DOWNLOAD_PATH = r"E:\Music\Marathi Ajay Atul"
+BASE_DOWNLOAD_PATH = r"E:\Projects\YouTubeDownload\Downloads"
 
 
 def extract_playlist_id(url):

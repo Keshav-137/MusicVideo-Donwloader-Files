@@ -12,7 +12,7 @@ import json
 URL_FILE = r"E:\Projects\YouTubeDownload\Songs.txt"
 
 # MP3 download folder
-DOWNLOAD_PATH = r"E:\Enrgetic"
+DOWNLOAD_PATH = r"E:\Projects\YouTubeDownload\Downloads"
 
 # FFmpeg location
 FFMPEG_PATH = (

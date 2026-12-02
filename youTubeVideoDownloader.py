@@ -1,5 +1,10 @@
 from yt_dlp import YoutubeDL
+import os
 import sys
+
+# Download folder
+DOWNLOAD_PATH = r"E:\Projects\YouTubeDownload\Downloads"
+os.makedirs(DOWNLOAD_PATH, exist_ok=True)
 
 # Enter YouTube video URL
 url = input("Enter YouTube video URL: ")
@@ -31,6 +36,9 @@ ydl_opts = {
     # -------------------------------------------------
 
     'format': 'bestvideo[height<=1080]+bestaudio/best[height<=1080]',
+
+    # Save downloads in the configured folder
+    'outtmpl': os.path.join(DOWNLOAD_PATH, '%(title)s.%(ext)s'),
 
     # Force MP4 output
     'merge_output_format': 'mp4',

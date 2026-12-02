@@ -4,7 +4,7 @@ import os
 # ==============================
 # Download folder
 # ==============================
-DOWNLOAD_PATH = "E:/YouTube_Audio"
+DOWNLOAD_PATH = r"E:\Projects\YouTubeDownload\Downloads"
 os.makedirs(DOWNLOAD_PATH, exist_ok=True)
 
 

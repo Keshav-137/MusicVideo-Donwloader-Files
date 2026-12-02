@@ -2,7 +2,7 @@ from yt_dlp import YoutubeDL
 import os
 
 # ---------- CHANGE DOWNLOAD PATH HERE ----------
-DOWNLOAD_PATH = "E:/YouTube_Videos"   # <-- CHANGE ONLY THIS
+DOWNLOAD_PATH = r"E:\Projects\YouTubeDownload\Downloads"
 # -----------------------------------------------
 
 # Create folder if it doesn't exist

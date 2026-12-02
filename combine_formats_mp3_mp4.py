@@ -4,7 +4,7 @@ import shutil
 from pathlib import Path
 
 # ====== CHANGE THESE FILE NAMES ======
-folder = os.path.dirname(os.path.abspath(__file__))
+folder = r"E:\Projects\YouTubeDownload\Downloads"
 video_file = os.path.join(folder, "Kahaani 2： Durga Rani Singh ｜ Vidya Balan, Arjun Rampal ｜ Sujoy Ghosh (Boundscript) [WWBhfdaRfro].f399.mp4")
 audio_file = os.path.join(folder, "Kahaani 2： Durga Rani Singh ｜ Vidya Balan, Arjun Rampal ｜ Sujoy Ghosh (Boundscript) [WWBhfdaRfro].f251.webm")
 
